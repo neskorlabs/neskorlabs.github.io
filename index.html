@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7ed">
+<title>Neskorlabs | Games &amp; apps by Mohanraj N</title>
+<meta name="description" content="Explore Pallanguli, a traditional South Indian seed game for Android, and meet Mohanraj N, the independent developer behind Neskorlabs.">
+<link rel="icon" href="seed.png">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf7ed;--forest:#123d33;--rust:#a33b19;--gold:#ffe19c}
+body{margin:0;background:var(--paper);color:var(--forest);font:17px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1180px,90%);margin:auto}
+header,nav,.brand,footer,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{min-height:92px;border-bottom:1px solid #123d3333}
+a{color:inherit;text-underline-offset:5px}
+nav a,.brand,.btn{text-decoration:none;font-weight:600}
+nav,footer,.btn,button{font-size:15px}
+.brand{gap:10px;font-size:24px;letter-spacing:-1px;font-weight:750}
+svg{width:40px;color:var(--rust)}
+nav a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #de7729;outline-offset:5px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:4%;padding:clamp(44px,6vw,86px) 1%}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,serif;line-height:1;font-weight:normal;letter-spacing:-.045em}
+h1{font-size:clamp(52px,6.3vw,90px)}
+em{color:var(--rust)}
+.intro p{max-width:410px;font-size:clamp(17px,1.6vw,21px);padding-bottom:5px}
+article{background:radial-gradient(ellipse at 80% 45%,#286653,transparent 60%),var(--forest);border-radius:28px;color:var(--paper);display:grid;grid-template-columns:40% 60%;align-items:center;overflow:hidden;padding:clamp(32px,4.6vw,66px) 0}
+.copy{padding-left:12%}
+.tag{font-size:12px;text-transform:uppercase;font-weight:750;letter-spacing:.16em;color:var(--gold)}
+h2{font-size:clamp(48px,5.6vw,78px);margin:19px 0}
+.copy p{max-width:365px;color:#f4efdf}
+.actions{justify-content:start;margin-top:28px;gap:18px;flex-wrap:wrap}
+button[hidden]{display:none}button,.btn{display:inline-block;font-family:inherit;cursor:pointer;border:none;background:var(--gold);color:var(--forest);font-weight:700;padding:13px 21px;border-radius:50px}
+button:hover{background:#ffedc4}
+button:disabled{cursor:wait}
+.figure{padding:0 4%}
+.board{position:relative;filter:drop-shadow(0 16px 14px #001d176e);aspect-ratio:3;background:url(board.png) center / contain no-repeat}
+.shell{width:2.8%;position:absolute;transform:translate(-50%,-50%) rotate(var(--angle));filter:drop-shadow(1px 2px 1px #31160899);pointer-events:none}
+#caption{text-align:center;color:#f3e8c9;font-size:14px;margin:28px 0 0;min-height:3em}
+.row{align-items:start;padding:64px 1%;gap:9%}
+.row section{flex:1}
+h3{font-size:36px;margin-bottom:18px}
+.row p{max-width:490px}
+.row a{display:inline-block;color:var(--rust);font-weight:600;margin-top:15px}
+footer{padding:24px 0 38px;border-top:1px solid #123d3333;flex-wrap:wrap}
+@media(max-width:850px){
+.intro,article{grid-template-columns:1fr;gap:26px}
+.intro p{max-width:550px}
+.copy{padding:0 7%}
+.copy p{max-width:none}
+.figure{padding:0 1%}
+#caption{padding:0 5%;margin-top:18px}
+.row{flex-direction:column;gap:32px;padding:40px 2%}
+}
+@media(max-width:550px){
+header{min-height:74px;gap:8px}
+.brand{font-size:20px;gap:6px}
+svg{width:30px}
+nav{gap:13px;font-size:13px}
+nav a:nth-child(2){display:none}
+h1{font-size:clamp(40px,10.8vw,55px)}
+h2{font-size:48px}
+article{border-radius:20px}
+.tag{font-size:10px}
+body{font-size:16px}
+footer{gap:10px;font-size:13px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor"><rect width="10" height="29" x="2" y="9" rx="5"/><rect width="10" height="29" x="28" y="2" rx="5"/><path d="M7 14L33 26" stroke="currentColor" stroke-width="10" stroke-linecap="round"/><circle cx="20" cy="6" r="4"/><circle cx="20" cy="34" r="4"/></svg>Neskorlabs</a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="intro"><h1>Games &amp; apps<br>by <em>Neskorlabs.</em></h1>
+<p>Hi, I’m Mohanraj N. My first game brings a traditional South Indian board game to your phone, one handful of seeds at a time.</p></section>
+<section id="projects" aria-label="Projects">
+<article>
+<div class="copy">
+<div class="tag">Android &nbsp; / &nbsp; In development</div>
+<h2>Pallanguli</h2>
+<p>Fourteen pits. Seventy seeds. Pick up a handful and decide where your next capture begins. Play on the same phone, take on the computer or challenge a friend online.</p>
+<div class="actions"><button id="demo" hidden>Watch the first sowing &nbsp;▶</button></div>
+</div>
+<div class="figure">
+<div class="board" role="img" aria-label="Carved wooden Pallanguli board with two rows of seven pits"></div>
+<p id="caption" aria-live="polite">Each pit starts with five seeds.</p>
+</div>
+</article>
+<!-- Add future project articles here. -->
+</section>
+<div class="row">
+<section id="about"><h3>About Neskorlabs</h3><p>Neskorlabs is my independent studio for games, apps and creative experiments. I also share AI music videos on the Neskorlabs YouTube channel.</p><a href="https://github.com/neskorlabs">GitHub ↗</a></section>
+<section id="contact"><h3>Get in touch</h3><p>Have a question or found a bug in Pallanguli? Tell me which phone you use and what happened so I can look into it.</p><a href="mailto:Neskorlabs@gmail.com">Neskorlabs@gmail.com ↗</a></section>
+</div>
+</main>
+<footer><span>© Neskorlabs · Mohanraj N</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const board=document.querySelector('.board'),btn=document.querySelector('#demo'),caption=document.querySelector('#caption');
+const centers=[[212,406],[342,406],[472,406],[599,406],[731,406],[859,405],[993,404],[994,269],[861,269],[730,268],[601,268],[473,268],[343,267],[208,269]];
+function render(counts){
+ const seeds=document.createDocumentFragment();
+ counts.forEach((n,i)=>{
+  for(let j=0;j<n;j++){
+   const a=j*2*Math.PI/5+i*.77,rad=j?25:0;
+   const shell=document.createElement('img');
+   shell.className='shell';shell.alt='';shell.src='seed.png';
+   shell.style.left=(centers[i][0]+rad*Math.cos(a))/12+'%';
+   shell.style.top=(centers[i][1]+rad*Math.sin(a)-137.5)/4+'%';
+   shell.style.setProperty('--angle',(i*53+j*137)+'deg');
+   seeds.appendChild(shell);
+  }
+ });
+ board.replaceChildren(seeds);
+}
+render(Array(14).fill(5));btn.hidden=false;
+btn.onclick=async()=>{
+ btn.disabled=true;
+ const counts=Array(14).fill(5),wait=ms=>new Promise(done=>setTimeout(done,ms));
+ render(counts);
+ caption.textContent='Pick up the five seeds in the bottom left pit.';
+ await wait(1100);
+ counts[0]=0;render(counts);
+ caption.textContent='Drop one seed into each of the next five pits.';
+ for(let i=1;i<=5;i++){await wait(520);counts[i]++;render(counts)}
+ caption.textContent='The next pit has seeds, so pick them up and keep going.';
+ btn.textContent='Replay the opening ↻';btn.disabled=false;
+};
+</script>
+</body></html>
+
